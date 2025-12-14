@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global reset */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #faf6e9 !important;
+  font-family: Arial, sans-serif;
+}
+
+/* ----- PAGE LAYOUT ----- */
+.min-h-screen {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  padding: 50px 0 !important;
+}
+
+/* ----- CARD ----- */
+/* ----- CARD (INCREASE WIDTH) ----- */
+.max-w-xl {
+  width: 450px !important;      /* ⬅️ Increase width of the white card */
+  max-width: 90% !important;    /* Responsive for small screens */
+  margin: auto !important;
+  background: #fff !important;
+  padding: 35px !important;
+  border-radius: 30px !important;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12) !important;
+  border: 5px solid #ddd !important;
+}
+
+/* Make the labels bold (Upload Fruit Image & Choose Model) */
+.max-w-xl label {
+  font-weight: 700 !important;  /* Bold */
+  font-size: 1.1rem !important; /* Slightly bigger like the screenshot */
+}
+
+
+/* ----- FORM LABELS ----- */
+form label {
+  font-weight: bold !important;
+  display: block !important;
+  margin-bottom: 6px !important;
+}
+
+/* Space between form items */
+form > * {
+  margin-bottom: 16px !important;
+}
+
+/* ----- FILE INPUT ----- */
+input[type="file"] {
+  display: block !important;
+  margin-top: 6px !important;
+}
+
+/* ----- DROPDOWN ----- */
+select {
+  width: 100% !important;
+  padding: 12px !important;
+  border-radius: 8px !important;
+  border: 1px solid #ccc !important;
+  font-size: 15px !important;
+  background: #fff !important;
+}
+
+/* ----- BUTTON ----- */
+button {
+  width: 100% !important;
+  background: #16a34a !important;
+  color: #fff !important;
+  padding: 12px !important;
+  border-radius: 8px !important;
+  font-size: 17px !important;
+  font-weight: bold !important;
+  border: 2px solid #000 !important;
+  transition: 0.2s ease-in-out !important;
+}
+
+button:hover {
+  background: #128c3a !important;
+}
+
+/* ----- PREVIEW IMAGE (fix size problem) ----- */
+.preview {
+  width: 160px !important;
+  height: 160px !important;
+  object-fit: cover !important;
+  border-radius: 10px !important;
+  display: block !important;
+  margin: 15px auto !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15) !important;
+}
+
+/* ----- FOOTER ----- */
+footer {
+  position: fixed !important;
+  bottom: 15px !important;
+  left: 20px !important;
+  font-size: 14px !important;
+}
